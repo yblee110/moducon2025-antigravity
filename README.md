@@ -4,7 +4,7 @@
 영화의 제목은 기억나지 않지만, 특정 장면이나 시각적 묘사가 떠오를 때가 있나요?
 **That Scene**은 사용자가 묘사한 장면을 AI가 분석하여 해당 영화를 찾아주는 스마트한 검색 서비스입니다.
 
-![Project Screenshot](https://via.placeholder.com/800x400?text=That+Scene+Screenshot)
+![Project Screenshot](project_title.png)
 
 ## ✨ 주요 기능
 
